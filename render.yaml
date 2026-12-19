@@ -1,0 +1,23 @@
+# استضافة عالباب المجانية على Render (Blueprint)
+# Render يقرأ هذا الملف تلقائيًا عند اختيار New → Blueprint
+services:
+  - type: web
+    name: 3albab
+    runtime: node
+    plan: free
+    region: frankfurt
+    buildCommand: npm install --omit=dev --no-audit --no-fund
+    startCommand: node server.js
+    healthCheckPath: /api/config
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: PAY_MODE
+        value: mock
+      - key: SECRET
+        generateValue: true
+      - key: ADMIN_PHONE
+        sync: false
+      - key: ADMIN_PASSWORD
+        sync: false
