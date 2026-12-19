@@ -1,0 +1,11 @@
+{
+  "name": "عالباب — طلبك لعند بابك",
+  "short_name": "عالباب",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F3F1EA",
+  "theme_color": "#0B6E4F",
+  "icons": [{ "src": "/img/logo.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
